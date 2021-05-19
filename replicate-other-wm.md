@@ -3,7 +3,7 @@ On this page you will see how to replicate
 (entirely or partially) the behavior of
 other (tiling) window managers.
 
-:warning: | Work in progress! (last update 22/10/2019).
+:warning: | Work in progress! (last update 19/05/2021).
 ---: | :----
 
 - [i3](#i3)
@@ -11,6 +11,7 @@ other (tiling) window managers.
 
 ### i3
 
+See [qtile-plasma](https://github.com/numirias/qtile-plasma) as a layout that replicates much of i3's basic tree system
 :warning: | TODO: replicate i3 / i3-gaps.
 ---: | :----
 
