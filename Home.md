@@ -48,6 +48,6 @@ This wiki contains other documents related to the development of Qtile:
 
 - [Google Summer of Code 2015 - Project ideas](https://github.com/qtile/qtile/wiki/gsoc-2015-project-ideas)
 
-## [Troubleshooting](https://github.com/qtile/qtile/wiki/troubleshooting)
-- [Java applications display issues](https://github.com/qtile/qtile/wiki/troubleshooting#java-applications)
+## Troubleshooting
+- [Java applications display issues](https://github.com/qtile/qtile/wiki/Java-applications-display-issues)
 - [Fixes for apps having issues in Qtile](https://github.com/qtile/qtile/wiki/Fixes-for-apps-having-issues-in-Qtile)
