@@ -50,3 +50,4 @@ This wiki contains other documents related to the development of Qtile:
 
 ## [Troubleshooting](https://github.com/qtile/qtile/wiki/troubleshooting)
 - [Java applications display issues](https://github.com/qtile/qtile/wiki/troubleshooting#java-applications)
+- [Fixes for apps having issues in Qtile](https://github.com/qtile/qtile/wiki/Fixes-for-apps-having-issues-in-Qtile)
