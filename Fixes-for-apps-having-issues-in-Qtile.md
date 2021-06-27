@@ -1,6 +1,16 @@
 ## Messed up sizing for apps than run in a terminal
 
-Apps that have given issues so far but feel free to add more:
+When launching terminal apps through keybindings, the dimensions of the output window aren't determined correctly. I'll use Ranger as an example but it's the same for all my terminal apps (Newsboat, Neomutt etc.)
+
+### Current behaviour:
+
+![](https://user-images.githubusercontent.com/59050442/106346832-6100dc80-62d3-11eb-898b-42a19c3e20ea.png)
+
+### Expected behaviour:
+
+![](https://user-images.githubusercontent.com/59050442/106346811-344cc500-62d3-11eb-97fc-2f83df63725f.png)
+
+### Apps that have given issues so far but feel free to add more:
 * [Ranger](https://github.com/ranger/ranger)
 * [Newsboat](https://github.com/newsboat/newsboat)
 
