@@ -20,7 +20,6 @@ Configuration examples:
 - [Widgets](https://github.com/qtile/qtile/wiki/widgets)
 - [Windows](https://github.com/qtile/qtile/wiki/windows)
 - [Workspaces](https://github.com/qtile/qtile/wiki/workspaces)
-- [Fixes for apps having issues in Qtile](https://github.com/qtile/qtile/wiki/Fixes-for-apps-having-issues-in-Qtile)
 
 Other documents:
 
