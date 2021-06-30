@@ -13,6 +13,7 @@ When launching terminal apps through keybindings, the dimensions of the output w
 ### Apps that have given issues so far but feel free to add more:
 * [Ranger](https://github.com/ranger/ranger)
 * [Newsboat](https://github.com/newsboat/newsboat)
+* [Music on Console](http://moc.daper.net/)
 
 I have a hacky fix for these issues which can be found on amongst my dotfiles here https://github.com/justinesmithies/dotfiles \
 Basically if you add the lines as featured below in a script it'll work and I just alias to my scripts for the correct names like ranger.\
