@@ -2,7 +2,7 @@
 <br>
 
 ## Undo mistakes
-`git reflog` to view history of git actions/states and find last good one.
+`git reflog` to view history of git actions/states and find last good one.<br>
 `git reset HEAD@{#}` to go back to last good git state.
 
 <br><br>
