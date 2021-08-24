@@ -1,43 +1,44 @@
-# Some quick info on git usage and troubleshooting
-<br>
-
 ## Undo mistakes
-`git reflog` to view history of git actions/states and find last good one.<br>
-`git reset HEAD@{#}` to go back to last good git state.
 
-<br><br>
+If your git history is really messed up and you don't know how to revert your changes, you can still use the `reflog` as a last resort.
+
+* `git reflog` will show you the history of your git actions so that you can find the last good state.
+* `git reset HEAD@{#}` will send you back to that state.
+
 ## Download a fork
-`git clone https://github.com/your_username/qtile.git`
 
-### Download a single branch (not recommended)
-`git clone https://github.com/your_username/qtile.git --branch branchname --single-branch`
+Click the `Fork` button on the top right of GitHub, then run `git clone git@github.com:qtile/YOUR-USERNAME/qtile.git`
 
-### Download other branches after single branch
-`git config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"` <br>
-`git fetch origin`
-
-<br><br>
 ## Commit and push changes
-`git commit -a -m "commit message"` -a is optional <br>
-`git push origin branchname`
 
-<br><br>
+> :warning: Please read [how to write good commit messages](https://chris.beams.io/posts/git-commit/). We want to know **why** you introduced changes, not what they are (we can read a diff).
+
+Create a branch for your modifications with `git checkout -B YOUR-BRANCH`, do your changes, and push them:
+
+```
+git commit -am "Good commit message"
+git push origin YOUR-BRANCH
+```
+
 ## Merge commits from upstream
-`git fetch origin`<br>
-`git pull` (-r to rebase instead of merge?)<br>
 
-<br><br>
+* `git remote add upstream https://github.com/qtile/qtile.git` to add the upstream repository as a remote (you only need to do this once).
+* `git checkout master` to switch to the master branch.
+* `git pull upstream master` to get the latest upstream changes.
+* `git checkout -` to go back to your previous branch (or `git checkout YOUR-BRANCH`).
+* `git rebase master` to rebase your changes on top of the latest upstream changes.
+
+If you have conflicts that you don't feel comfortable resolving yet, you can still abort the rebase with `git rebase --abort`.
+
+If not, you can now push the freshly updated branch with `git push --force-with-lease origin YOUR-BRANCH`
+
 ## Squash commits
-### Method 1
-run `git rebase -i master` then change all but first commit from `pick` to `s` or `squash`
 
-### Method 2 (only works if no one else has merged commits after you start)
-`git reset --soft HEAD~#` where # is the number of commits you've made.<br>
-`git commit -a -m "messages from previous commits"`<br>
-`git push --force origin branchname`<br>
+If you want to group multiple commits into one, follow the same steps as above but run `git rebase -i master` instead of `git rebase master`.
 
-<br><br>
+In the interactive menu, change all but the first commit from `pick` to `s` or `squash`.
+
 ## Tips and tricks
-- Don't make changes on your master/main branch.
-  Create another branch and use main as a reference point.
-- `git rev-parse` branchname and origin/branchname to check commit SHAs
+
+* Don't make changes on your `master` branch. Create another branch and use `master` as a reference point.
+* `git log --color --graph --abbrev-commit --all` to check commit SHAs.
