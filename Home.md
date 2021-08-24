@@ -4,6 +4,7 @@
 ---: | :----
 
 ## Configuration examples
+
 In this wiki you will find many configuration examples:
 
 - [Application launchers](https://github.com/qtile/qtile/wiki/app-launchers)
@@ -44,11 +45,15 @@ In this wiki you will find many configuration examples:
 - [Workspaces](https://github.com/qtile/qtile/wiki/workspaces)
 
 ## Other documents
+
 This wiki contains other documents related to the development of Qtile:
 
 - [Google Summer of Code 2015 - Project ideas](https://github.com/qtile/qtile/wiki/gsoc-2015-project-ideas)
 
 ## Troubleshooting
+
+These pages contain solutions for common problems.
+
 - [Java applications display issues](https://github.com/qtile/qtile/wiki/Java-applications-display-issues)
 - [Fixes for apps having issues in Qtile](https://github.com/qtile/qtile/wiki/Fixes-for-apps-having-issues-in-Qtile)
 - [Git Usage and Troubleshooting](https://github.com/qtile/qtile/wiki/Git-Usage-and-Troubleshooting)
