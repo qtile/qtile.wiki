@@ -11,7 +11,8 @@ Click the `Fork` button on the top right of GitHub, then run `git clone git@gith
 
 ## Commit and push changes
 
-> :warning: Please read [how to write good commit messages](https://chris.beams.io/posts/git-commit/). We want to know **why** you introduced changes, not what they are (we can read a diff).
+:warning: | Please read [how to write good commit messages](https://chris.beams.io/posts/git-commit/).
+---: | :----
 
 Create a branch for your modifications with `git checkout -B YOUR-BRANCH`, do your changes, and push them:
 
