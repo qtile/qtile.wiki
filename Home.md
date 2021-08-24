@@ -56,4 +56,4 @@ These pages contain solutions for common problems.
 
 - [Java applications display issues](https://github.com/qtile/qtile/wiki/Java-applications-display-issues)
 - [Fixes for apps having issues in Qtile](https://github.com/qtile/qtile/wiki/Fixes-for-apps-having-issues-in-Qtile)
-- [Git Usage and Troubleshooting](https://github.com/qtile/qtile/wiki/Git-Usage-and-Troubleshooting)
+- [Git usage and troubleshooting](https://github.com/qtile/qtile/wiki/Git-Usage-and-Troubleshooting)
