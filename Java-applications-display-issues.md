@@ -1,4 +1,3 @@
-## Java applications display issues
 Applications that are built with Java may sometimes not load correctly.
 If it happens, it might be because you changed the window manager name
 at the end of your configuration file:
