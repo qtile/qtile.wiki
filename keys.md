@@ -215,3 +215,21 @@ To use the `Numpad` keys as key bindings use the following table:
 | 7          | KP_Home   |
 | 8          | KP_Up     |
 | 9          | KP_Prior  |
+
+## Switching between virtual consoles with Ctrl+Alt+F*n*
+
+Do you use key combinations such as Ctrl+Alt+F1 to switch between virtual consoles?
+The default Qtile configuration doesn't provide that, but you can add the necessary key bindings.
+
+```
+Key(["control", "mod1"], "F1", lazy.core.change_vt(1), desc="Go to virtual console 1"),
+Key(["control", "mod1"], "F2", lazy.core.change_vt(2), desc="Go to virtual console 2"),
+Key(["control", "mod1"], "F3", lazy.core.change_vt(3), desc="Go to virtual console 3"),
+```
+
+...and so on. 
+On 0.18.1 and before there is no `lazy.core`; instead use `lazy.change_vt`. For example:
+
+```
+Key(["mod1", "control"], "F1", lazy.change_vt(1), desc="Go to virtual console 1"),
+```
