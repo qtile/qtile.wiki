@@ -10,6 +10,7 @@ This page shows code snippets related to keyboard keys configuration.
     - [Xfce4-screenshot](#xfce4-screenshot)
 - [Using the Hyper key](#using-the-hyper-key)
 - [Using the Numpad keys](#using-the-numpad-keys)
+- [Switching between virtual consoles with Ctrl+Alt+F*n*](#switching-between-virtual-consoles-with-ctrlaltfn)
 
 ### Enum classes that hold keys
 While waiting for the snippet in
