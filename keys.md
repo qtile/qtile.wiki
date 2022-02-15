@@ -102,7 +102,7 @@ mouse = [
 
 ### Multimedia keys
 To find the name of the multimedia keys in Qtile, go to the
-[libqtile/xkeysyms.py](https://github.com/qtile/qtile/blob/master/libqtile/xkeysyms.py)
+[libqtile/xkeysyms.py](https://github.com/qtile/qtile/blob/master/libqtile/backend/x11/xkeysyms.py)
 page.
 
 #### Audio keys
