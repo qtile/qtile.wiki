@@ -27,7 +27,7 @@ floating_layout = layout.Floating(
         Match(title="ST7789"),  # wasp-os simulator
         Match(title="branchdialog"),  # gitk
         Match(title="pinentry"),  # GPG key password entry
-        Match(title="apt-listchanges"),  # GPG key password entry
+        Match(title="apt-listchanges"),  # 
         Match(wm_class="zoom.real "),  # Zoom
     ],
     border_focus = springGreen
