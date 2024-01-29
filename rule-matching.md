@@ -1,6 +1,6 @@
 ## Rule matching
 This page shows code snippets related to rule matching.
-
+```
 floating_layout = layout.Floating(
     float_rules=[
         # Run the utility of `xprop` to see the wm class and name of an X client.
@@ -32,6 +32,6 @@ floating_layout = layout.Floating(
     ],
     border_focus = springGreen
 )
-
+```
 :warning: | Work in progress! (last update 29-Jan-2024).
 ---: | :----
